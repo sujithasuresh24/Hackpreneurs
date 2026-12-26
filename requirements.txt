@@ -1,0 +1,13 @@
+psycopg[binary]>=3.1
+psycopg2-binary==2.9.13
+python-dotenv
+sqlalchemy
+bcrypt>=4.0
+streamlit
+plotly
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+pillow

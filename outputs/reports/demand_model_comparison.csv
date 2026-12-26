@@ -1,0 +1,12 @@
+Model,MAE,RMSE,WAPE,R2,Training_Time_Seconds,Selected,Test_MAE,Test_RMSE,Test_WAPE,Test_R2
+XGBoost,13.8657,24.7452,6.7836,0.9134,4.43,True,12.1211,20.2411,6.5853,0.9271
+LightGBM,13.9138,24.589,6.8071,0.9145,2.29,False,,,,
+Hist Gradient Boosting,13.9408,24.686,6.8203,0.9138,2.8,False,,,,
+CatBoost,13.9472,24.5929,6.8235,0.9145,7.13,False,,,,
+Random Forest - Final,13.9929,24.9099,6.8459,0.9123,136.96,False,,,,
+Random Forest - Initial,14.2481,25.2227,6.9707,0.9101,22.94,False,,,,
+Extra Trees,14.5645,26.2189,7.1255,0.9028,18.43,False,,,,
+Decision Tree,16.0486,28.5059,7.8516,0.8851,29.92,False,,,,
+Linear Regression,16.221,27.3104,7.9359,0.8945,1.32,False,,,,
+Ridge,16.3612,27.6072,8.0045,0.8922,0.33,False,,,,
+Previous 7 Observations Baseline,26.0394,38.6075,12.7394,0.7893,0.06,False,,,,

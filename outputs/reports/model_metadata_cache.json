@@ -1,0 +1,41 @@
+{
+  "demand": {
+    "model_name": "XGBoost",
+    "metrics": {
+      "MAE": 12.1072,
+      "RMSE": 20.1497,
+      "WAPE": 6.5778,
+      "R2": 0.9278
+    },
+    "feature_count": 32,
+    "threshold": null,
+    "target": "units_sold"
+  },
+  "stock": {
+    "model_name": "Random Forest",
+    "metrics": {
+      "Accuracy": 0.9509,
+      "Precision": 0.684,
+      "Recall": 0.2629,
+      "F1": 0.3798,
+      "PR_AUC": 0.3039,
+      "ROC_AUC": 0.6901
+    },
+    "feature_count": 41,
+    "threshold": 0.7,
+    "target": "future_stockout_7_days"
+  },
+  "waste": {
+    "model_name": "XGBoost",
+    "metrics": {
+      "MAE": 6.594531520792473,
+      "RMSE": 10.081502477114897,
+      "WAPE": 5.500609336854708,
+      "R2": 0.9666989355330262
+    },
+    "feature_count": 40,
+    "low_risk_threshold": 93.0,
+    "high_risk_threshold": 154.0,
+    "target": "future_waste_7_days"
+  }
+}
