@@ -117,10 +117,12 @@ Database credentials are configured separately using environment variables.
 ## 8. Project Structure
 
 ```text
-smart_waste_management/
+Hackpreneurs/
 │
 ├── app.py
 ├── assets/
+│   └── images/
+│
 ├── config/
 ├── dashboard/
 ├── data/
@@ -136,6 +138,7 @@ smart_waste_management/
 ├── utils/
 ├── .streamlit/
 ├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
@@ -144,13 +147,13 @@ smart_waste_management/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sujithasuresh24/Hackpreneurs.git
 ```
 
 ### Step 2: Navigate to the Project Folder
 
 ```bash
-cd smart_waste_management
+cd Hackpreneurs
 ```
 
 ### Step 3: Create a Virtual Environment
